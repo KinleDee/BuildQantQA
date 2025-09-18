@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>BuildQuant QA - ITP</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #135bec;
+        --secondary-color: #f0f2f4;
+        --text-primary: #111318;
+        --text-secondary: #616f89;
+        --border-color: #dbdfe6;
+        --success-color: #22c55e;
+        --warning-color: #f59e0b;
+        --error-color: #ef4444;
+        --info-color: #3b82f6;
+      }
+      .status-badge {
+        @apply inline-flex items-center gap-x-1.5 rounded-full px-2 py-1 text-xs font-medium;
+      }
+      .status-completed {
+        @apply bg-green-100 text-green-700;
+      }
+      .status-in-progress {
+        @apply bg-amber-100 text-amber-700;
+      }
+      .status-not-started {
+        @apply bg-gray-100 text-gray-700;
+      }
+      .status-hold-point {
+        @apply bg-red-100 text-red-700;
+      }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+<div class="relative flex size-full min-h-screen flex-col group/design-root" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 bg-white px-6 py-3 shadow-sm">
+<div class="flex items-center gap-4 text-gray-800">
+<div class="text-[var(--primary-color)]">
+<svg class="h-8 w-8" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold tracking-tight text-gray-900">BuildQuant QA</h1>
+</div>
+<div class="flex items-center gap-4">
+<nav class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-600">
+<a class="hover:text-[var(--primary-color)] transition-colors" href="#">Projects</a>
+<a class="hover:text-[var(--primary-color)] transition-colors" href="#">Lots</a>
+<a class="hover:text-[var(--primary-color)] transition-colors" href="#">ITPs</a>
+<a class="hover:text-[var(--primary-color)] transition-colors" href="#">Reports</a>
+<a class="hover:text-[var(--primary-color)] transition-colors" href="#">Settings</a>
+</nav>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-white shadow-md" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuATKuEL7tMsPSovT1TAdL0C0HHXnM7meWnDj92YevrrCeGLdANdImaZbEFA78XjZzXEUkewuaL3Lo4Imn-OnGF9ZAMicJws_QFDrxUSAGa3q8q_K674IeTnURCjQNDFSavp-n-qp9JH2nImTERGoMsDuBRUfDzpXf2Xwsp1gKYH4-upMP_beqiJYwNkoh_OORhUUvghZD_XN9mOIIgYLGT2Vfv8XskM1bZkLe4sT1zOrCgEEQwNde2Jqkbi6xnzmyp0BKNnmUOIWw");'></div>
+</div>
+</header>
+<main class="flex-1 bg-gray-50">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8">
+<div class="flex flex-col gap-8">
+<div>
+<nav aria-label="Breadcrumb" class="flex">
+<ol class="flex items-center space-x-2 text-sm" role="list">
+<li>
+<a class="text-gray-500 hover:text-gray-700" href="#">Projects</a>
+</li>
+<li>
+<div class="flex items-center">
+<svg aria-hidden="true" class="h-5 w-5 flex-shrink-0 text-gray-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" fill-rule="evenodd"></path>
+</svg>
+<a class="ml-2 text-gray-500 hover:text-gray-700" href="#">Project Alpha</a>
+</div>
+</li>
+<li>
+<div class="flex items-center">
+<svg aria-hidden="true" class="h-5 w-5 flex-shrink-0 text-gray-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" fill-rule="evenodd"></path>
+</svg>
+<span class="ml-2 font-medium text-gray-800">Lot 123</span>
+</div>
+</li>
+</ol>
+</nav>
+<div class="mt-4">
+<h1 class="text-3xl font-bold tracking-tight text-gray-900">Lot 123 Details</h1>
+<p class="mt-1 text-sm text-gray-500">Lot 123 of Project Alpha</p>
+</div>
+</div>
+<div class="border-b border-gray-200">
+<nav aria-label="Tabs" class="-mb-px flex space-x-8">
+<a class="border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm" href="#">Overview</a>
+<a aria-current="page" class="border-[var(--primary-color)] text-[var(--primary-color)] whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm" href="#">ITP</a>
+<a class="border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm" href="#">Documents</a>
+</nav>
+</div>
+<div class="bg-white shadow-sm rounded-lg">
+<div class="px-4 py-5 sm:p-6">
+<h2 class="text-lg font-medium leading-6 text-gray-900">Inspection and Test Plan (ITP)</h2>
+<div class="mt-6 flow-root">
+<ul class="-my-5 divide-y divide-gray-200" role="list">
+<li class="py-4">
+<div class="flex items-center space-x-4">
+<input checked="" class="h-5 w-5 rounded border-gray-300 text-[var(--primary-color)] focus:ring-[var(--primary-color)]" type="checkbox"/>
+<div class="min-w-0 flex-1">
+<p class="truncate text-sm font-medium text-gray-900">Excavation and Foundation Preparation</p>
+</div>
+<div>
+<span class="status-badge status-completed">Completed</span>
+</div>
+</div>
+</li>
+<li class="py-4">
+<div class="flex items-center space-x-4">
+<input checked="" class="h-5 w-5 rounded border-gray-300 text-[var(--primary-color)] focus:ring-[var(--primary-color)]" type="checkbox"/>
+<div class="min-w-0 flex-1">
+<p class="truncate text-sm font-medium text-gray-900">Reinforcement Placement</p>
+</div>
+<div>
+<span class="status-badge status-completed">Completed</span>
+</div>
+</div>
+</li>
+<li class="py-4">
+<div class="flex items-center space-x-4">
+<input checked="" class="h-5 w-5 rounded border-gray-300 text-[var(--primary-color)] focus:ring-[var(--primary-color)]" type="checkbox"/>
+<div class="min-w-0 flex-1">
+<p class="truncate text-sm font-medium text-gray-900">Concrete Pouring</p>
+</div>
+<div>
+<span class="status-badge status-completed">Completed</span>
+</div>
+</div>
+</li>
+<li class="py-4 bg-red-50 rounded-md -mx-4 px-4">
+<div class="flex items-center space-x-4">
+<input checked="" class="h-5 w-5 rounded border-gray-300 text-[var(--primary-color)] focus:ring-[var(--primary-color)]" type="checkbox"/>
+<div class="min-w-0 flex-1">
+<p class="truncate text-sm font-medium text-gray-900">Hold Point: Initial Inspection</p>
+<p class="text-sm text-red-600">Pending Approval</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="status-badge status-hold-point">Hold Point</span>
+<button class="flex items-center justify-center p-2 rounded-md hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[var(--primary-color)]">
+<span class="material-symbols-outlined text-gray-600">qr_code_2</span>
+</button>
+</div>
+</div>
+</li>
+<li class="py-4">
+<div class="flex items-center space-x-4">
+<input class="h-5 w-5 rounded border-gray-300 text-[var(--primary-color)] focus:ring-[var(--primary-color)]" type="checkbox"/>
+<div class="min-w-0 flex-1">
+<p class="truncate text-sm font-medium text-gray-900">Curing and Finishing</p>
+</div>
+<div>
+<span class="status-badge status-in-progress">In Progress</span>
+</div>
+</div>
+</li>
+<li class="py-4">
+<div class="flex items-center space-x-4">
+<input class="h-5 w-5 rounded border-gray-300 text-[var(--primary-color)] focus:ring-[var(--primary-color)]" type="checkbox"/>
+<div class="min-w-0 flex-1">
+<p class="truncate text-sm font-medium text-gray-900">Final Inspection</p>
+</div>
+<div>
+<span class="status-badge status-not-started">Not Started</span>
+</div>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

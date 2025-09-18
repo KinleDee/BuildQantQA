@@ -1,0 +1,202 @@
+<html><head>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<meta charset="utf-8"/>
+</head>
+<body class="bg-gray-50">
+<div class="relative flex size-full min-h-screen flex-col bg-gray-50 group/design-root overflow-x-hidden" style="--select-button-svg: url('data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2724px%27 height=%2724px%27 fill=%27rgb(97,111,137)%27 viewBox=%270 0 256 256%27%3e%3cpath d=%27M181.66,170.34a8,8,0,0,1,0,11.32l-48,48a8,8,0,0,1-11.32,0l-48-48a8,8,0,0,1,11.32-11.32L128,212.69l42.34-42.35A8,8,0,0,1,181.66,170.34Zm-96-84.68L128,43.31l42.34,42.35a8,8,0,0,0,11.32-11.32l-48-48a8,8,0,0,0-11.32,0l-48-48A8,8,0,0,0,85.66,85.66Z%27%3e%3c/path%3e%3c/svg%3e'); font-family: Inter, &quot;Noto Sans&quot;, sans-serif;">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 bg-white px-10 py-3">
+<div class="flex items-center gap-4 text-gray-800">
+<div class="size-8 text-[#135bec]">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-gray-900 text-lg font-bold leading-tight tracking-[-0.015em]">BuildQuant QA</h2>
+</div>
+<div class="flex flex-1 justify-end gap-2">
+<nav class="flex items-center gap-2">
+<a class="text-gray-600 hover:text-gray-900 px-4 py-2 rounded-md text-sm font-medium leading-normal" href="#">Dashboard</a>
+<a class="text-gray-600 hover:text-gray-900 px-4 py-2 rounded-md text-sm font-medium leading-normal" href="#">Projects</a>
+<a class="text-gray-600 hover:text-gray-900 px-4 py-2 rounded-md text-sm font-medium leading-normal" href="#">Reports</a>
+<a class="text-white bg-[#135bec] px-4 py-2 rounded-md text-sm font-medium leading-normal" href="#">Integrations</a>
+</nav>
+<div class="ml-6 flex items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD8VE7vRDuXgWtelOmRGJSUzRk2CQbGFoVH4Era5Ap_j6ZO_VfGGmmNc1bcThkqyabJ3zV1Ug_7jOpSkLAZHuQsaWqR_I2vd7kmWmFlJlg-gh1FI8bISEIjzSLOP4xGRcp8aAL0pr819DwRW7dIXJfo4bl7SMG9vV8EFlJ8iyf3eLz-xTCnoZ70Ky16Ust0_9lJj-dWnHOSCL1Hmn3azlQNjjLyYQ9cetm5o96iTrCBAxj0V9SABi3QYDJ7YL07Bv3hnwhlQdec_Q");'></div>
+</div>
+</div>
+</header>
+<main class="flex-1 px-10 py-8">
+<div class="mx-auto max-w-5xl">
+<div class="mb-8">
+<h1 class="text-gray-900 tracking-tight text-4xl font-bold">Accounting Integrations</h1>
+<p class="text-gray-600 text-base mt-2">Connect your accounting system to BuildQuant QA to streamline financial processes.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="md:col-span-1">
+<h2 class="text-gray-900 text-lg font-semibold">Integration Setup</h2>
+<p class="text-sm text-gray-500 mt-1">Connect to Xero, MYOB, or QuickBooks.</p>
+</div>
+<div class="md:col-span-2 bg-white p-6 rounded-lg border border-gray-200 shadow-sm">
+<div class="space-y-6">
+<div>
+<label class="block text-sm font-medium text-gray-700" for="accounting-system">Accounting System</label>
+<select class="mt-1 form-select flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md text-gray-900 focus:outline-0 focus:ring-2 focus:ring-[#135bec] border-gray-300 bg-white focus:border-[#135bec] h-11 bg-[image:--select-button-svg] placeholder:text-gray-400 px-3 text-base font-normal" id="accounting-system">
+<option>Select a system...</option>
+<option value="xero">Xero</option>
+<option value="myob">MYOB</option>
+<option value="quickbooks">QuickBooks</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700" for="api-key">API Key</label>
+<input class="mt-1 form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md text-gray-900 focus:outline-0 focus:ring-2 focus:ring-[#135bec] border-gray-300 bg-white focus:border-[#135bec] h-11 placeholder:text-gray-400 px-3 text-base font-normal" id="api-key" placeholder="Enter your API key" type="password" value=""/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700" for="company-id">Company ID</label>
+<input class="mt-1 form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md text-gray-900 focus:outline-0 focus:ring-2 focus:ring-[#135bec] border-gray-300 bg-white focus:border-[#135bec] h-11 placeholder:text-gray-400 px-3 text-base font-normal" id="company-id" placeholder="Enter your Company ID" value=""/>
+</div>
+<div class="flex justify-end">
+<button class="flex items-center justify-center gap-2 rounded-md h-10 px-4 bg-[#135bec] text-white text-sm font-semibold leading-normal shadow-sm hover:bg-blue-600">
+<span class="material-symbols-outlined">link</span>
+<span>Connect</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<hr class="my-10 border-gray-200"/>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="md:col-span-1">
+<h2 class="text-gray-900 text-lg font-semibold">Data Mapping</h2>
+<p class="text-sm text-gray-500 mt-1">Map fields between BuildQuant QA and your accounting system.</p>
+</div>
+<div class="md:col-span-2">
+<div class="bg-white p-6 rounded-lg border border-gray-200 shadow-sm mb-6">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 items-end">
+<div>
+<label class="block text-sm font-medium text-gray-700" for="bq-field">BuildQuant QA Field</label>
+<select class="mt-1 form-select flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md text-gray-900 focus:outline-0 focus:ring-2 focus:ring-[#135bec] border-gray-300 bg-white focus:border-[#135bec] h-11 bg-[image:--select-button-svg] placeholder:text-gray-400 px-3 text-base font-normal" id="bq-field">
+<option>Select a field</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700" for="as-field">Accounting System Field</label>
+<select class="mt-1 form-select flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md text-gray-900 focus:outline-0 focus:ring-2 focus:ring-[#135bec] border-gray-300 bg-white focus:border-[#135bec] h-11 bg-[image:--select-button-svg] placeholder:text-gray-400 px-3 text-base font-normal" id="as-field">
+<option>Select a field</option>
+</select>
+</div>
+<div class="sm:col-span-2 flex justify-end">
+<button class="flex items-center justify-center gap-2 rounded-md h-10 px-4 bg-gray-100 text-gray-800 text-sm font-semibold leading-normal shadow-sm hover:bg-gray-200 border border-gray-300">
+<span class="material-symbols-outlined">add</span>
+<span>Add Mapping</span>
+</button>
+</div>
+</div>
+</div>
+<div class="overflow-hidden rounded-lg border border-gray-200 bg-white shadow-sm">
+<table class="min-w-full divide-y divide-gray-200">
+<thead class="bg-gray-50">
+<tr>
+<th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider" scope="col">BuildQuant QA Field</th>
+<th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider" scope="col">Accounting System Field</th>
+<th class="relative px-6 py-3" scope="col"><span class="sr-only">Actions</span></th>
+</tr>
+</thead>
+<tbody class="bg-white divide-y divide-gray-200">
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Project Code</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Project Number</td>
+<td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+<a class="text-[#135bec] hover:text-blue-700" href="#">Edit</a>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Task Name</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Description</td>
+<td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+<a class="text-[#135bec] hover:text-blue-700" href="#">Edit</a>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Cost Code</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Account Code</td>
+<td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+<a class="text-[#135bec] hover:text-blue-700" href="#">Edit</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<hr class="my-10 border-gray-200"/>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="md:col-span-1">
+<h2 class="text-gray-900 text-lg font-semibold">Export Jobs</h2>
+<p class="text-sm text-gray-500 mt-1">Manage and monitor data export jobs.</p>
+</div>
+<div class="md:col-span-2">
+<div class="flex justify-end mb-6">
+<button class="flex items-center justify-center gap-2 rounded-md h-10 px-4 bg-[#135bec] text-white text-sm font-semibold leading-normal shadow-sm hover:bg-blue-600">
+<span class="material-symbols-outlined">upload</span>
+<span>Initiate Export</span>
+</button>
+</div>
+<div class="overflow-hidden rounded-lg border border-gray-200 bg-white shadow-sm">
+<table class="min-w-full divide-y divide-gray-200">
+<thead class="bg-gray-50">
+<tr>
+<th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider" scope="col">Job ID</th>
+<th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider" scope="col">Status</th>
+<th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider" scope="col">Date</th>
+<th class="relative px-6 py-3" scope="col"><span class="sr-only">Actions</span></th>
+</tr>
+</thead>
+<tbody class="bg-white divide-y divide-gray-200">
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">12345</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800">Completed</span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">2024-01-15</td>
+<td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+<a class="text-[#135bec] hover:text-blue-700" href="#">View</a>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">67890</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-blue-100 text-blue-800">In Progress</span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">2024-01-20</td>
+<td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+<a class="text-[#135bec] hover:text-blue-700" href="#">View</a>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">11223</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-red-100 text-red-800">Failed</span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">2024-01-25</td>
+<td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+<a class="text-[#135bec] hover:text-blue-700" href="#">View</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>BuildQuant QA - Hold Point</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #135bec;
+      }
+    </style>
+</head>
+<body class="bg-gray-50">
+<div class="relative flex size-full min-h-screen flex-col group/design-root overflow-x-hidden" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-center whitespace-nowrap border-b border-solid border-b-gray-200 px-4 py-4 md:px-10 md:py-6">
+<div class="flex items-center gap-3 text-gray-800">
+<svg class="h-8 w-8 text-[var(--primary-color)]" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+<h2 class="text-xl font-bold tracking-tight text-gray-900">BuildQuant QA</h2>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-8 px-4 sm:px-6 lg:px-8">
+<div class="w-full max-w-lg rounded-lg bg-white p-6 shadow-md">
+<div class="mb-6 text-center">
+<h1 class="text-3xl font-bold tracking-tight text-gray-900">Hold Point Details</h1>
+<p class="mt-2 text-sm text-gray-500">Review and action the hold point below.</p>
+</div>
+<div class="space-y-4 border-t border-gray-200 pt-6">
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between">
+<p class="text-sm font-medium text-gray-500">Lot ID</p>
+<p class="mt-1 text-sm font-semibold text-gray-900 sm:mt-0">Lot 123</p>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between">
+<p class="text-sm font-medium text-gray-500">Hold Point</p>
+<p class="mt-1 text-sm font-semibold text-gray-900 sm:mt-0">Foundation Inspection</p>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between">
+<p class="text-sm font-medium text-gray-500">Date Created</p>
+<p class="mt-1 text-sm font-semibold text-gray-900 sm:mt-0">2024-01-15</p>
+</div>
+</div>
+<div class="mt-6">
+<label class="block text-sm font-medium text-gray-700" for="comment">Comment <span class="text-red-500">*</span></label>
+<div class="mt-1">
+<textarea class="form-textarea block w-full rounded-md border-gray-300 shadow-sm focus:border-[var(--primary-color)] focus:ring-[var(--primary-color)] sm:text-sm" id="comment" name="comment" placeholder="Your comment is required..." required="" rows="4"></textarea>
+</div>
+</div>
+<div class="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2">
+<button class="flex w-full items-center justify-center rounded-md border border-gray-300 bg-white px-4 py-3 text-sm font-semibold text-gray-700 shadow-sm hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-gray-400 focus:ring-offset-2">
+<span class="material-symbols-outlined mr-2"> close </span>
+                Reject
+              </button>
+<button class="flex w-full items-center justify-center rounded-md border border-transparent bg-[var(--primary-color)] px-4 py-3 text-sm font-semibold text-white shadow-sm hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)] focus:ring-offset-2">
+<span class="material-symbols-outlined mr-2"> check </span>
+                Approve
+              </button>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

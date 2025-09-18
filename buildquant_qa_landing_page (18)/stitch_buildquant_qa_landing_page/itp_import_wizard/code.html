@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BuildQuant QA - Import ITP Steps</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter:wght@400;500;600;700&amp;family=Noto+Sans:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+    :root {
+      --primary-color: #135bec;
+      --primary-hover-color: #0b4cce;
+      --secondary-text-color: #64748b;
+      --border-color: #e2e8f0;
+      --background-color: #f8fafc;
+    }
+    .btn-primary {
+      @apply bg-[var(--primary-color)] text-white hover:bg-[var(--primary-hover-color)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary-color)];
+    }
+    .nav-link.active {
+        @apply text-[var(--primary-color)] border-b-2 border-[var(--primary-color)] font-semibold;
+    }
+    .nav-link {
+        @apply text-slate-500 hover:text-slate-700 transition-colors duration-200 pb-3 -mb-px;
+    }
+  </style>
+</head>
+<body class="bg-slate-50" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="relative flex size-full min-h-screen flex-col bg-white group/design-root overflow-x-hidden">
+<header class="sticky top-0 z-10 flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 bg-white px-6 py-3">
+<div class="flex items-center gap-4 text-slate-800">
+<div class="size-8 text-[var(--primary-color)]">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-slate-900 text-xl font-bold">BuildQuant QA</h2>
+</div>
+<nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+<a class="hover:text-slate-900" href="#">Dashboard</a>
+<a class="hover:text-slate-900" href="#">Projects</a>
+<a class="text-[var(--primary-color)] font-semibold" href="#">ITP Templates</a>
+<a class="hover:text-slate-900" href="#">ITPs</a>
+<a class="hover:text-slate-900" href="#">Reports</a>
+<a class="hover:text-slate-900" href="#">Settings</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="relative rounded-full p-2 hover:bg-slate-100">
+<span class="material-symbols-outlined text-slate-600">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCzTGa_g7qnAwGlmEBD7vFnoy7v3EjiW707BZJ_b_psvoXFBndXQtVqW9Pydlnps7h4x45eM_v15H808V0zkdhrClvoeeaCmt5QCkUhX0ZDQPXJXtLGLWCxufNUCFXiTxciFqxxng8kgXAnjHe93xsUPPbfpz1YvqznZ1c2ev8m1IeJr1W4QzCK70HsGsJhbFMgROn3KL2ftCBVU4uvQ0_439whVa4XYeqtl5JGzn25FUkr5kr8g9o5Tw4VXACh4M5u_TzozvqkZA");'></div>
+</div>
+</header>
+<main class="flex-1 bg-[var(--background-color)]">
+<div class="mx-auto max-w-4xl py-12 px-4 sm:px-6 lg:px-8">
+<div class="bg-white rounded-lg shadow-sm">
+<div class="p-6 border-b border-[var(--border-color)]">
+<h1 class="text-2xl font-bold text-slate-900">Import ITP Steps</h1>
+<p class="mt-1 text-sm text-[var(--secondary-text-color)]">Add new steps to your ITP template by pasting data or uploading a file.</p>
+</div>
+<div class="p-6">
+<div class="border-b border-slate-200">
+<nav aria-label="Tabs" class="-mb-px flex space-x-8">
+<a aria-current="page" class="nav-link active group inline-flex items-center gap-2 whitespace-nowrap border-b-2 px-1 py-4 text-sm font-medium" href="#">
+<span class="material-symbols-outlined text-base"> content_paste </span>
+<span>Paste CSV/XLSX Data</span>
+</a>
+<a class="nav-link group inline-flex items-center gap-2 whitespace-nowrap border-b-2 border-transparent px-1 py-4 text-sm font-medium" href="#">
+<span class="material-symbols-outlined text-base"> upload_file </span>
+<span>Upload File</span>
+</a>
+</nav>
+</div>
+<div class="py-6">
+<label class="block text-sm font-medium text-slate-700 mb-2" for="data-paste">Paste your data</label>
+<textarea class="form-textarea block w-full rounded-md border-[var(--border-color)] shadow-sm focus:border-[var(--primary-color)] focus:ring-[var(--primary-color)] sm:text-sm min-h-48 placeholder:text-slate-400" id="data-paste" placeholder="Paste your CSV or Excel data here. The first row should be headers."></textarea>
+</div>
+<div class="space-y-6 pt-4">
+<h3 class="text-lg font-semibold leading-6 text-slate-900">Column Mapping</h3>
+<p class="mt-1 text-sm text-[var(--secondary-text-color)]">Match your columns to the required fields.</p>
+<div class="grid grid-cols-1 gap-y-6 sm:grid-cols-2 sm:gap-x-8">
+<div class="space-y-2">
+<label class="block text-sm font-medium text-slate-700" for="step-no-col">Step Number</label>
+<select class="block w-full rounded-md border-gray-300 py-2 pl-3 pr-10 text-base focus:border-indigo-500 focus:outline-none focus:ring-indigo-500 sm:text-sm" id="step-no-col" name="step_no_col">
+<option>Select column...</option>
+<option>Column A</option>
+<option>Column B</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="block text-sm font-medium text-slate-700" for="title-col">Title</label>
+<select class="block w-full rounded-md border-gray-300 py-2 pl-3 pr-10 text-base focus:border-indigo-500 focus:outline-none focus:ring-indigo-500 sm:text-sm" id="title-col" name="title_col">
+<option>Select column...</option>
+<option>Column A</option>
+<option selected="">Column B</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="block text-sm font-medium text-slate-700" for="hold-point-col">Hold Point (Yes/No)</label>
+<select class="block w-full rounded-md border-gray-300 py-2 pl-3 pr-10 text-base focus:border-indigo-500 focus:outline-none focus:ring-indigo-500 sm:text-sm" id="hold-point-col" name="hold_point_col">
+<option>Select column...</option>
+<option>Column A</option>
+<option>Column B</option>
+</select>
+</div>
+</div>
+</div>
+<div class="pt-8">
+<h3 class="text-lg font-semibold leading-6 text-slate-900">Data Preview</h3>
+<p class="mt-1 text-sm text-[var(--secondary-text-color)]">This is a preview of the data to be imported. Issues will be highlighted.</p>
+<div class="mt-4 flow-root">
+<div class="-mx-4 -my-2 overflow-x-auto sm:-mx-6 lg:-mx-8">
+<div class="inline-block min-w-full py-2 align-middle sm:px-6 lg:px-8">
+<div class="overflow-hidden shadow ring-1 ring-black ring-opacity-5 sm:rounded-lg">
+<table class="min-w-full divide-y divide-slate-300">
+<thead class="bg-slate-50">
+<tr>
+<th class="py-3.5 pl-4 pr-3 text-left text-sm font-semibold text-slate-900 sm:pl-6" scope="col">Step Number</th>
+<th class="px-3 py-3.5 text-left text-sm font-semibold text-slate-900" scope="col">Title</th>
+<th class="px-3 py-3.5 text-left text-sm font-semibold text-slate-900" scope="col">Hold Point</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-200 bg-white">
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-slate-900 sm:pl-6">1</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-slate-500">Excavation</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-slate-500">
+<span class="inline-flex items-center rounded-full bg-green-100 px-2.5 py-0.5 text-xs font-medium text-green-800">Yes</span>
+</td>
+</tr>
+<tr class="bg-red-50">
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-red-900 sm:pl-6">2</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-red-700">Foundation</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-red-700">
+<span class="inline-flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base text-red-600">error</span>
+<span>Invalid Value</span>
+</span>
+</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-slate-900 sm:pl-6">3</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-slate-500">Backfilling</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-slate-500">
+<span class="inline-flex items-center rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-800">No</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-end gap-x-3 bg-slate-50 px-6 py-4 rounded-b-lg border-t border-[var(--border-color)]">
+<button class="rounded-md bg-white px-3.5 py-2.5 text-sm font-semibold text-slate-900 shadow-sm ring-1 ring-inset ring-slate-300 hover:bg-slate-50" type="button">Cancel</button>
+<button class="inline-flex items-center gap-2 rounded-md btn-primary px-3.5 py-2.5 text-sm font-semibold shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2" type="button">
+<span class="material-symbols-outlined text-base"> cloud_upload </span>
+<span>Import 3 Steps</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

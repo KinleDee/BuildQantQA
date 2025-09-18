@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BuildQuant QA - Create Daywork Entry</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter:wght@400;500;600;700&amp;family=Noto+Sans:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+        :root {
+            --primary-color: #135bec;
+            --secondary-color: #f0f2f4;
+            --text-primary: #111318;
+            --text-secondary: #616f89;
+            --border-color: #dbdfe6;
+        }
+        .form-select {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236B7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+            background-position: right 0.5rem center;
+            background-repeat: no-repeat;
+            background-size: 1.5em 1.5em;
+            padding-right: 2.5rem;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+        }
+        .signature-pad {
+            border: 2px dashed var(--border-color);
+            border-radius: 0.5rem;
+            cursor: crosshair;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800" style="font-family: Inter, 'Noto Sans', sans-serif;">
+<div class="relative flex size-full min-h-screen flex-col bg-white group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-gray-200 px-10 py-4 shadow-sm">
+<div class="flex items-center gap-4 text-gray-800">
+<div class="w-8 h-8 text-[var(--primary-color)]">
+<svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold tracking-tight">BuildQuant QA</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+<a class="text-gray-600 hover:text-[var(--primary-color)] transition-colors" href="#">Dashboard</a>
+<a class="text-gray-600 hover:text-[var(--primary-color)] transition-colors" href="#">Projects</a>
+<a class="text-gray-600 hover:text-[var(--primary-color)] transition-colors" href="#">QA</a>
+<a class="text-[var(--primary-color)] font-semibold border-b-2 border-[var(--primary-color)] pb-1" href="#">Dayworks</a>
+<a class="text-gray-600 hover:text-[var(--primary-color)] transition-colors" href="#">Reports</a>
+<a class="text-gray-600 hover:text-[var(--primary-color)] transition-colors" href="#">Settings</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="relative rounded-full p-2 hover:bg-gray-100">
+<span class="material-symbols-outlined text-gray-600">notifications</span>
+<span class="absolute top-1 right-1 block h-2 w-2 rounded-full bg-red-500"></span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCxWlghH5Ox_scMdBpdfQFOVaJfOyHs9OQIDBMoisWGzdfhuZZLNy3Jn4AGpG9XCBfopQx8I0KuPpH_UG6HXDgJKW4SRlB0Pw_3iR_gNjMX7-H4twy-ucJgx3wALmIJBA12meRdgcNTZI46UOzcVtgqhMRzrcLM4wO5STHh1XLiVKaezqWJty0Y5TOyq0ghdS--f5_RUBf33KpqIfVHGiAKsanO8cw5G1rdGy4MLHo64hGPtpn3neTiLLcd0HErrphxkjpa4unG2Q");'></div>
+</div>
+</header>
+<main class="flex-1 bg-gray-50/50 py-10">
+<div class="container mx-auto max-w-4xl px-4">
+<div class="mb-8">
+<h2 class="text-3xl font-bold text-gray-900">Create Daywork Entry</h2>
+<p class="text-gray-500 mt-1">Fill in the details below to create a new daywork entry.</p>
+</div>
+<div class="bg-white p-8 rounded-xl shadow-sm border border-gray-200 space-y-8">
+<section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-1" for="project">Project</label>
+<select class="form-select w-full rounded-md border-gray-300 shadow-sm focus:border-[var(--primary-color)] focus:ring-[var(--primary-color)] focus:ring-opacity-50" id="project" name="project">
+<option>Project Alpha - Site A</option>
+<option>Project Beta - Site B</option>
+<option>Project Gamma - Site C</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-1" for="date">Date</label>
+<input class="form-input w-full rounded-md border-gray-300 shadow-sm focus:border-[var(--primary-color)] focus:ring-[var(--primary-color)] focus:ring-opacity-50" id="date" name="date" type="date" value="2024-07-31"/>
+</div>
+<div class="md:col-span-2">
+<label class="block text-sm font-medium text-gray-700 mb-1" for="description">Description of Work</label>
+<textarea class="form-textarea w-full rounded-md border-gray-300 shadow-sm focus:border-[var(--primary-color)] focus:ring-[var(--primary-color)] focus:ring-opacity-50" id="description" name="description" placeholder="e.g., Installation of steel reinforcement for foundation slab..." rows="3"></textarea>
+</div>
+</section>
+<hr class="border-gray-200"/>
+<section>
+<div class="flex justify-between items-center mb-4">
+<h3 class="text-xl font-semibold text-gray-900">Labor</h3>
+<button class="flex items-center gap-2 text-sm font-medium text-[var(--primary-color)] hover:text-blue-700 transition-colors">
+<span class="material-symbols-outlined">add_circle</span>
+                                    Add Labor
+                                </button>
+</div>
+<div class="overflow-x-auto rounded-lg border border-gray-200">
+<table class="w-full text-sm text-left text-gray-500">
+<thead class="text-xs text-gray-700 uppercase bg-gray-50">
+<tr>
+<th class="px-6 py-3" scope="col">Role</th>
+<th class="px-6 py-3 text-center" scope="col">Hours</th>
+<th class="px-6 py-3 text-right" scope="col">Rate</th>
+<th class="px-6 py-3 text-right" scope="col">Total</th>
+<th class="px-6 py-3 text-center" scope="col">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="bg-white border-b">
+<td class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap">Steel Fixer</td>
+<td class="px-6 py-4 text-center">8</td>
+<td class="px-6 py-4 text-right">$45.00</td>
+<td class="px-6 py-4 text-right font-medium text-gray-800">$360.00</td>
+<td class="px-6 py-4 text-center text-gray-400"><button class="hover:text-red-500"><span class="material-symbols-outlined text-base">delete</span></button></td>
+</tr>
+<tr class="bg-white border-b">
+<td class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap">Welder</td>
+<td class="px-6 py-4 text-center">6</td>
+<td class="px-6 py-4 text-right">$50.00</td>
+<td class="px-6 py-4 text-right font-medium text-gray-800">$300.00</td>
+<td class="px-6 py-4 text-center text-gray-400"><button class="hover:text-red-500"><span class="material-symbols-outlined text-base">delete</span></button></td>
+</tr>
+<tr class="bg-white">
+<td class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap">Site Supervisor</td>
+<td class="px-6 py-4 text-center">4</td>
+<td class="px-6 py-4 text-right">$60.00</td>
+<td class="px-6 py-4 text-right font-medium text-gray-800">$240.00</td>
+<td class="px-6 py-4 text-center text-gray-400"><button class="hover:text-red-500"><span class="material-symbols-outlined text-base">delete</span></button></td>
+</tr>
+</tbody>
+<tfoot>
+<tr class="font-semibold text-gray-900">
+<th class="px-6 py-3 text-base text-right" colspan="3" scope="row">Total Labor Cost</th>
+<td class="px-6 py-3 text-right text-base">$900.00</td>
+<td></td>
+</tr>
+</tfoot>
+</table>
+</div>
+</section>
+<hr class="border-gray-200"/>
+<section>
+<div class="flex justify-between items-center mb-4">
+<h3 class="text-xl font-semibold text-gray-900">Plant &amp; Equipment</h3>
+<button class="flex items-center gap-2 text-sm font-medium text-[var(--primary-color)] hover:text-blue-700 transition-colors">
+<span class="material-symbols-outlined">add_circle</span>
+                                    Add Plant
+                                </button>
+</div>
+<div class="overflow-x-auto rounded-lg border border-gray-200">
+<table class="w-full text-sm text-left text-gray-500">
+<thead class="text-xs text-gray-700 uppercase bg-gray-50">
+<tr>
+<th class="px-6 py-3" scope="col">Equipment</th>
+<th class="px-6 py-3 text-center" scope="col">Hours</th>
+<th class="px-6 py-3 text-right" scope="col">Rate</th>
+<th class="px-6 py-3 text-right" scope="col">Total</th>
+<th class="px-6 py-3 text-center" scope="col">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="bg-white border-b">
+<td class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap">Crane</td>
+<td class="px-6 py-4 text-center">5</td>
+<td class="px-6 py-4 text-right">$100.00</td>
+<td class="px-6 py-4 text-right font-medium text-gray-800">$500.00</td>
+<td class="px-6 py-4 text-center text-gray-400"><button class="hover:text-red-500"><span class="material-symbols-outlined text-base">delete</span></button></td>
+</tr>
+<tr class="bg-white">
+<td class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap">Welding Machine</td>
+<td class="px-6 py-4 text-center">6</td>
+<td class="px-6 py-4 text-right">$20.00</td>
+<td class="px-6 py-4 text-right font-medium text-gray-800">$120.00</td>
+<td class="px-6 py-4 text-center text-gray-400"><button class="hover:text-red-500"><span class="material-symbols-outlined text-base">delete</span></button></td>
+</tr>
+</tbody>
+<tfoot>
+<tr class="font-semibold text-gray-900">
+<th class="px-6 py-3 text-base text-right" colspan="3" scope="row">Total Plant Cost</th>
+<td class="px-6 py-3 text-right text-base">$620.00</td>
+<td></td>
+</tr>
+</tfoot>
+</table>
+</div>
+</section>
+<hr class="border-gray-200"/>
+<section>
+<h3 class="text-xl font-semibold text-gray-900 mb-4">Photos</h3>
+<div class="flex flex-col items-center justify-center w-full p-8 border-2 border-dashed border-gray-300 rounded-lg text-center">
+<span class="material-symbols-outlined text-5xl text-gray-400">cloud_upload</span>
+<p class="mt-2 text-sm text-gray-600">
+<span class="font-semibold text-[var(--primary-color)]">Click to upload</span> or drag and drop
+                                </p>
+<p class="text-xs text-gray-500">PNG, JPG, GIF up to 10MB</p>
+<input class="hidden" multiple="" type="file"/>
+</div>
+</section>
+<hr class="border-gray-200"/>
+<section>
+<h3 class="text-xl font-semibold text-gray-900 mb-4">Client Sign-Off</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-1" for="client-name">Client Representative Name</label>
+<input class="form-input w-full rounded-md border-gray-300 shadow-sm focus:border-[var(--primary-color)] focus:ring-[var(--primary-color)] focus:ring-opacity-50" id="client-name" name="client-name" placeholder="John Doe" type="text"/>
+</div>
+<div class="md:col-span-2">
+<label class="block text-sm font-medium text-gray-700 mb-1">Client Signature</label>
+<div class="signature-pad h-40 bg-gray-50 flex items-center justify-center">
+<p class="text-gray-400">Click or tap here to sign</p>
+</div>
+<button class="text-xs text-gray-500 hover:text-red-500 mt-1">Clear Signature</button>
+</div>
+</div>
+</section>
+<div class="flex justify-end gap-4 pt-6">
+<button class="px-6 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-md shadow-sm hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-500">Cancel</button>
+<button class="px-8 py-2 text-sm font-medium text-white bg-[var(--primary-color)] border border-transparent rounded-md shadow-sm hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[var(--primary-color)]">Submit Daywork</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

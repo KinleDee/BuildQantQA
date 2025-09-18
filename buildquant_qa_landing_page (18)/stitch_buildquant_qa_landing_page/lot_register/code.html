@@ -1,0 +1,245 @@
+<html><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-50: #f0f6fe;
+        --primary-100: #e0edfd;
+        --primary-200: #c2dafb;
+        --primary-300: #a3c7f9;
+        --primary-400: #85b4f7;
+        --primary-500: #66a1f5;
+        --primary-600: #478ef3;
+        --primary-700: #135bec;
+        --primary-800: #104ebe;
+        --primary-900: #0c3b8f;
+      }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="relative flex size-full min-h-screen flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 bg-white px-6 py-4">
+<div class="flex items-center gap-4">
+<div class="size-8 text-primary-700">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em]">BuildQuant QA</h2>
+</div>
+<div class="flex items-center gap-4">
+<nav class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-600">
+<a class="hover:text-primary-700" href="#">Dashboard</a>
+<a class="text-primary-700 font-semibold" href="#">Lots</a>
+<a class="hover:text-primary-700" href="#">Reports</a>
+<a class="hover:text-primary-700" href="#">Settings</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="relative rounded-full p-2 text-gray-500 hover:bg-gray-100 hover:text-gray-700">
+<span class="material-symbols-outlined"> notifications </span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB6dXP28KhqLGCC94AObBXiUVxHOpiIx5L-CCB4O9m7z38GKL3CoxBg9xWQPZvqjyCviQ1K_iOFzpZjD49DAR5UmCWMBFOMhb65oK6ZJL9Oyk-VlG1JQOTmYpQH-KfqzQSjU1amvkRtXWsW4_y0psV--b5MGdE7cHTv_bPv-nnw7T7eIGThjz3RfF8RdVBqSUXurw3Nn0MgIB0q3OpbgiEhNCXFZMtlqHW0bQnfvds_TmX1vWDzn5YK6PIhVLLYnXfohN77ZHL_CA");'></div>
+</div>
+</div>
+</header>
+<main class="flex-1 px-6 py-8 md:px-10">
+<div class="mx-auto max-w-7xl">
+<div class="mb-6 flex flex-wrap items-center justify-between gap-4">
+<h1 class="text-3xl font-bold">Lots</h1>
+<button class="flex items-center justify-center gap-2 rounded-md bg-primary-700 px-4 py-2 text-sm font-medium text-white shadow-sm hover:bg-primary-600">
+<span class="material-symbols-outlined"> add </span>
+<span class="truncate">New Lot</span>
+</button>
+</div>
+<div class="mb-6 flex flex-wrap gap-4">
+<div class="relative">
+<button class="flex h-10 items-center justify-center gap-2 rounded-md border border-gray-300 bg-white px-4 text-sm font-medium text-gray-700 hover:bg-gray-50">
+<span>Status</span>
+<span class="material-symbols-outlined text-gray-500"> expand_more </span>
+</button>
+</div>
+<div class="relative">
+<button class="flex h-10 items-center justify-center gap-2 rounded-md border border-gray-300 bg-white px-4 text-sm font-medium text-gray-700 hover:bg-gray-50">
+<span>Work Type</span>
+<span class="material-symbols-outlined text-gray-500"> expand_more </span>
+</button>
+</div>
+</div>
+<div class="overflow-hidden rounded-lg border border-gray-200 bg-white shadow-sm @container">
+<table class="w-full">
+<thead class="bg-gray-50">
+<tr>
+<th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider text-gray-500">Lot</th>
+<th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider text-gray-500">Status</th>
+<th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider text-gray-500">Work Type</th>
+<th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider text-gray-500"># Hold Points</th>
+<th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider text-gray-500"># NCRs</th>
+<th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider text-gray-500">Pass Rate</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-200">
+<tr class="cursor-pointer hover:bg-gray-50">
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Lot 1</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm">
+<span class="inline-flex items-center rounded-full bg-yellow-100 px-2.5 py-0.5 text-xs font-medium text-yellow-800"> In Progress </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Electrical</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">5</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">2</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
+<div class="flex items-center gap-2">
+<div class="w-24 overflow-hidden rounded-full bg-gray-200"><div class="h-2 rounded-full bg-primary-700" style="width: 80%;"></div></div>
+<span class="font-medium text-gray-700">80%</span>
+</div>
+</td>
+</tr>
+<tr class="cursor-pointer hover:bg-gray-50">
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Lot 2</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm">
+<span class="inline-flex items-center rounded-full bg-green-100 px-2.5 py-0.5 text-xs font-medium text-green-800"> Completed </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Plumbing</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">0</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">0</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
+<div class="flex items-center gap-2">
+<div class="w-24 overflow-hidden rounded-full bg-gray-200"><div class="h-2 rounded-full bg-green-500" style="width: 100%;"></div></div>
+<span class="font-medium text-gray-700">100%</span>
+</div>
+</td>
+</tr>
+<tr class="cursor-pointer hover:bg-gray-50">
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Lot 3</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm">
+<span class="inline-flex items-center rounded-full bg-yellow-100 px-2.5 py-0.5 text-xs font-medium text-yellow-800"> In Progress </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">HVAC</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">3</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">1</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
+<div class="flex items-center gap-2">
+<div class="w-24 overflow-hidden rounded-full bg-gray-200"><div class="h-2 rounded-full bg-primary-700" style="width: 90%;"></div></div>
+<span class="font-medium text-gray-700">90%</span>
+</div>
+</td>
+</tr>
+<tr class="cursor-pointer hover:bg-gray-50">
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Lot 4</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm">
+<span class="inline-flex items-center rounded-full bg-green-100 px-2.5 py-0.5 text-xs font-medium text-green-800"> Completed </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Electrical</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">0</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">0</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
+<div class="flex items-center gap-2">
+<div class="w-24 overflow-hidden rounded-full bg-gray-200"><div class="h-2 rounded-full bg-green-500" style="width: 100%;"></div></div>
+<span class="font-medium text-gray-700">100%</span>
+</div>
+</td>
+</tr>
+<tr class="cursor-pointer hover:bg-gray-50">
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Lot 5</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm">
+<span class="inline-flex items-center rounded-full bg-yellow-100 px-2.5 py-0.5 text-xs font-medium text-yellow-800"> In Progress </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Plumbing</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">2</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">0</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
+<div class="flex items-center gap-2">
+<div class="w-24 overflow-hidden rounded-full bg-gray-200"><div class="h-2 rounded-full bg-primary-700" style="width: 95%;"></div></div>
+<span class="font-medium text-gray-700">95%</span>
+</div>
+</td>
+</tr>
+<tr class="cursor-pointer hover:bg-gray-50">
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Lot 6</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm">
+<span class="inline-flex items-center rounded-full bg-green-100 px-2.5 py-0.5 text-xs font-medium text-green-800"> Completed </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">HVAC</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">0</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">0</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
+<div class="flex items-center gap-2">
+<div class="w-24 overflow-hidden rounded-full bg-gray-200"><div class="h-2 rounded-full bg-green-500" style="width: 100%;"></div></div>
+<span class="font-medium text-gray-700">100%</span>
+</div>
+</td>
+</tr>
+<tr class="cursor-pointer hover:bg-gray-50">
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Lot 7</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm">
+<span class="inline-flex items-center rounded-full bg-yellow-100 px-2.5 py-0.5 text-xs font-medium text-yellow-800"> In Progress </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Electrical</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">4</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">1</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
+<div class="flex items-center gap-2">
+<div class="w-24 overflow-hidden rounded-full bg-gray-200"><div class="h-2 rounded-full bg-primary-700" style="width: 85%;"></div></div>
+<span class="font-medium text-gray-700">85%</span>
+</div>
+</td>
+</tr>
+<tr class="cursor-pointer hover:bg-gray-50">
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Lot 8</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm">
+<span class="inline-flex items-center rounded-full bg-green-100 px-2.5 py-0.5 text-xs font-medium text-green-800"> Completed </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Plumbing</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">0</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">0</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
+<div class="flex items-center gap-2">
+<div class="w-24 overflow-hidden rounded-full bg-gray-200"><div class="h-2 rounded-full bg-green-500" style="width: 100%;"></div></div>
+<span class="font-medium text-gray-700">100%</span>
+</div>
+</td>
+</tr>
+<tr class="cursor-pointer hover:bg-gray-50">
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Lot 9</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm">
+<span class="inline-flex items-center rounded-full bg-yellow-100 px-2.5 py-0.5 text-xs font-medium text-yellow-800"> In Progress </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">HVAC</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">1</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">0</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
+<div class="flex items-center gap-2">
+<div class="w-24 overflow-hidden rounded-full bg-gray-200"><div class="h-2 rounded-full bg-primary-700" style="width: 98%;"></div></div>
+<span class="font-medium text-gray-700">98%</span>
+</div>
+</td>
+</tr>
+<tr class="cursor-pointer hover:bg-gray-50">
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Lot 10</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm">
+<span class="inline-flex items-center rounded-full bg-green-100 px-2.5 py-0.5 text-xs font-medium text-green-800"> Completed </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Electrical</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">0</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">0</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
+<div class="flex items-center gap-2">
+<div class="w-24 overflow-hidden rounded-full bg-gray-200"><div class="h-2 rounded-full bg-green-500" style="width: 100%;"></div></div>
+<span class="font-medium text-gray-700">100%</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #135bec;
+      }
+    </style>
+</head>
+<body class="bg-gray-50" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="relative flex size-full min-h-screen flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-gray-200 bg-white px-10 py-3">
+<div class="flex items-center gap-4 text-gray-900">
+<div class="size-6 text-[var(--primary-color)]">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-gray-900 text-lg font-bold leading-tight tracking-[-0.015em]">
+              BuildQuant QA
+            </h2>
+</div>
+<div class="flex flex-1 justify-end gap-2">
+<nav class="flex items-center gap-2">
+<a class="text-gray-600 hover:text-gray-900 rounded-md px-3 py-2 text-sm font-medium leading-normal" href="#">Dashboard</a>
+<a class="text-gray-600 hover:text-gray-900 rounded-md px-3 py-2 text-sm font-medium leading-normal" href="#">Projects</a>
+<a class="text-white bg-[var(--primary-color)] rounded-md px-3 py-2 text-sm font-medium leading-normal" href="#">Lots</a>
+<a class="text-gray-600 hover:text-gray-900 rounded-md px-3 py-2 text-sm font-medium leading-normal" href="#">Checklists</a>
+<a class="text-gray-600 hover:text-gray-900 rounded-md px-3 py-2 text-sm font-medium leading-normal" href="#">Users</a>
+</nav>
+<div class="ml-6 flex items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDj4yQnAXdegSpAiK-bdfCWOYz58f4Z_poQaOplyxqbtuTHRtROECVnRvj_ViV8cSyXS5oD2zKStO05eOjJYY7U41l6live8_VAF5PkFIX35vCR4e3211fdh29yu2ajTOUDjM5Zk7r8aL6JRmCkxKqJX-UHrZV1z1FG7FzAHs7-6AvUA_8h8ENg8j0FG-tbDgy3zmCzr5o89N8SZTGrCq4z2nC77wHhfFI1ss0JvwzbhN2GwWg5-au0IgM0UIDYRhsPIWf0YmBCrQ");'></div>
+</div>
+</div>
+</header>
+<main class="flex-1 px-10 py-8">
+<div class="mx-auto max-w-7xl">
+<div class="mb-6">
+<div class="flex flex-wrap items-center gap-2">
+<a class="text-gray-500 hover:text-[var(--primary-color)] text-sm font-medium leading-normal" href="#">Projects</a>
+<span class="text-gray-500 text-sm font-medium leading-normal">/</span>
+<a class="text-gray-500 hover:text-[var(--primary-color)] text-sm font-medium leading-normal" href="#">Lot 123</a>
+<span class="text-gray-500 text-sm font-medium leading-normal">/</span>
+<span class="text-gray-900 text-sm font-medium leading-normal">Hold Points</span>
+</div>
+</div>
+<div class="mb-6 flex flex-wrap items-start justify-between gap-4">
+<div class="flex flex-col gap-1">
+<h1 class="text-gray-900 text-3xl font-bold leading-tight tracking-tight">
+                  Hold Points Register
+                </h1>
+<p class="text-gray-500 text-base font-normal leading-normal">
+                  Manage and track all hold points for Lot 123.
+                </p>
+</div>
+<button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md border border-transparent bg-[var(--primary-color)] px-4 py-2 text-sm font-medium text-white shadow-sm hover:bg-blue-700">
+<span class="material-symbols-outlined"> add </span>
+                New Hold Point
+              </button>
+</div>
+<div class="overflow-hidden rounded-lg border border-gray-200 bg-white">
+<div class="overflow-x-auto">
+<table class="min-w-full divide-y divide-gray-200">
+<thead class="bg-gray-50">
+<tr>
+<th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider text-gray-500" scope="col">
+                        Checklist Item
+                      </th>
+<th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider text-gray-500" scope="col">
+                        Status
+                      </th>
+<th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider text-gray-500" scope="col">
+                        Request Details
+                      </th>
+<th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider text-gray-500" scope="col">
+                        Approval Details
+                      </th>
+<th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider text-gray-500" scope="col">
+                        QR Code
+                      </th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-200 bg-white">
+<tr>
+<td class="whitespace-nowrap px-6 py-4 text-sm font-medium text-gray-900">
+                        Foundation Inspection
+                      </td>
+<td class="whitespace-nowrap px-6 py-4 text-sm">
+<span class="inline-flex items-center rounded-full bg-yellow-100 px-2.5 py-0.5 text-xs font-medium text-yellow-800">Pending</span>
+</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500">
+<div class="flex flex-col">
+<span class="font-medium text-gray-800">Alex Harper</span>
+<span>2024-07-26</span>
+</div>
+</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500">
+                        Awaiting approval
+                      </td>
+<td class="whitespace-nowrap px-6 py-4 text-sm">
+<a class="inline-flex items-center gap-1 font-medium text-[var(--primary-color)] hover:text-blue-700" href="#">
+<span class="material-symbols-outlined text-base">
+                            qr_code_2
+                          </span>
+                          View QR
+                        </a>
+</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap px-6 py-4 text-sm font-medium text-gray-900">
+                        Electrical Wiring Check
+                      </td>
+<td class="whitespace-nowrap px-6 py-4 text-sm">
+<span class="inline-flex items-center rounded-full bg-green-100 px-2.5 py-0.5 text-xs font-medium text-green-800">Approved</span>
+</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500">
+<div class="flex flex-col">
+<span class="font-medium text-gray-800">Jordan Carter</span>
+<span>2024-07-20</span>
+</div>
+</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500">
+<div class="flex flex-col">
+<span class="font-medium text-gray-800">Blake Thompson</span>
+<span>2024-07-21</span>
+</div>
+</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm">
+<a class="inline-flex items-center gap-1 font-medium text-[var(--primary-color)] hover:text-blue-700" href="#">
+<span class="material-symbols-outlined text-base">
+                            qr_code_2
+                          </span>
+                          View QR
+                        </a>
+</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap px-6 py-4 text-sm font-medium text-gray-900">
+                        Plumbing System Test
+                      </td>
+<td class="whitespace-nowrap px-6 py-4 text-sm">
+<span class="inline-flex items-center rounded-full bg-red-100 px-2.5 py-0.5 text-xs font-medium text-red-800">Rejected</span>
+</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500">
+<div class="flex flex-col">
+<span class="font-medium text-gray-800">Casey Evans</span>
+<span>2024-07-15</span>
+</div>
+</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500">
+<div class="flex flex-col">
+<span class="font-medium text-gray-800">Quinn Mitchell</span>
+<span>2024-07-16</span>
+</div>
+</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm">
+<a class="inline-flex items-center gap-1 font-medium text-[var(--primary-color)] hover:text-blue-700" href="#">
+<span class="material-symbols-outlined text-base">
+                            qr_code_2
+                          </span>
+                          View QR
+                        </a>
+</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap px-6 py-4 text-sm font-medium text-gray-900">
+                        HVAC Installation Review
+                      </td>
+<td class="whitespace-nowrap px-6 py-4 text-sm">
+<span class="inline-flex items-center rounded-full bg-yellow-100 px-2.5 py-0.5 text-xs font-medium text-yellow-800">Pending</span>
+</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500">
+<div class="flex flex-col">
+<span class="font-medium text-gray-800">Riley Bennett</span>
+<span>2024-07-10</span>
+</div>
+</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500">
+                        Awaiting approval
+                      </td>
+<td class="whitespace-nowrap px-6 py-4 text-sm">
+<a class="inline-flex items-center gap-1 font-medium text-[var(--primary-color)] hover:text-blue-700" href="#">
+<span class="material-symbols-outlined text-base">
+                            qr_code_2
+                          </span>
+                          View QR
+                        </a>
+</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap px-6 py-4 text-sm font-medium text-gray-900">
+                        Final Building Inspection
+                      </td>
+<td class="whitespace-nowrap px-6 py-4 text-sm">
+<span class="inline-flex items-center rounded-full bg-green-100 px-2.5 py-0.5 text-xs font-medium text-green-800">Approved</span>
+</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500">
+<div class="flex flex-col">
+<span class="font-medium text-gray-800">Avery Clark</span>
+<span>2024-07-05</span>
+</div>
+</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500">
+<div class="flex flex-col">
+<span class="font-medium text-gray-800">Morgan Davis</span>
+<span>2024-07-06</span>
+</div>
+</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm">
+<a class="inline-flex items-center gap-1 font-medium text-[var(--primary-color)] hover:text-blue-700" href="#">
+<span class="material-symbols-outlined text-base">
+                            qr_code_2
+                          </span>
+                          View QR
+                        </a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

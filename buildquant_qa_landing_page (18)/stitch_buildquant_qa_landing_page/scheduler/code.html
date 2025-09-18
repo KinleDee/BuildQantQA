@@ -1,0 +1,194 @@
+<html><head>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<meta charset="utf-8"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #135bec;
+      }
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+</head>
+<body class="bg-gray-50">
+<div class="relative flex size-full min-h-screen flex-col bg-white group/design-root overflow-x-hidden" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-gray-200 px-10 py-4">
+<div class="flex items-center gap-4 text-gray-800">
+<svg class="size-8 text-[var(--primary-color)]" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+<h2 class="text-gray-800 text-xl font-bold leading-tight tracking-[-0.015em]">BuildQuant QA</h2>
+</div>
+<div class="flex items-center gap-6">
+<nav class="flex items-center gap-6">
+<a class="text-gray-600 hover:text-gray-900 text-sm font-medium leading-normal" href="#">Dashboard</a>
+<a class="text-[var(--primary-color)] text-sm font-semibold leading-normal" href="#">Schedule</a>
+<a class="text-gray-600 hover:text-gray-900 text-sm font-medium leading-normal" href="#">Reports</a>
+<a class="text-gray-600 hover:text-gray-900 text-sm font-medium leading-normal" href="#">Settings</a>
+</nav>
+<div class="w-px h-6 bg-gray-200"></div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCqrI6luNgAo_ll1adI-JAh5BY-UrHl59ThWEmPOqx-zcVG9Cq8Obny7WVbERk6sZrM8KDGij9lQ_DZ0OFXA44-p369CGo6aw6_nSX4SYcQjeeqa4udFuwOLTAULtd_6-qXIsHq2egfMregrSPOAxvD_IN-j9TLnoHEScK7gsm_vv3uzuilZWAH3hhTMxMW4FdWl4hQxpNaSe8N0Drr1V-yR9uEJi0Hz2Ud_WHX2EFqDUFpv3D5LSM4MV088aimC5XE5f520ZcRWg");'></div>
+</div>
+</header>
+<div class="px-10 flex flex-1 flex-col py-8">
+<div class="flex flex-col gap-8">
+<div class="flex flex-wrap items-center justify-between gap-4">
+<h1 class="text-gray-800 text-3xl font-bold leading-tight">Schedule</h1>
+<button class="flex min-w-[84px] items-center justify-center gap-2 rounded-md h-10 px-4 bg-[var(--primary-color)] text-white text-sm font-medium leading-normal shadow-sm hover:bg-blue-600 transition-colors">
+<span class="material-symbols-outlined"> add </span>
+<span class="truncate">New Entry</span>
+</button>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+<div class="bg-white border border-gray-200 rounded-lg p-4">
+<div class="flex items-center justify-between mb-4">
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-gray-100">
+<span class="material-symbols-outlined text-gray-600">chevron_left</span>
+</button>
+<p class="text-gray-800 text-lg font-semibold">July 2024</p>
+<div class="w-10"></div>
+</div>
+<div class="grid grid-cols-7 text-center">
+<p class="text-gray-500 text-xs font-bold py-2">S</p>
+<p class="text-gray-500 text-xs font-bold py-2">M</p>
+<p class="text-gray-500 text-xs font-bold py-2">T</p>
+<p class="text-gray-500 text-xs font-bold py-2">W</p>
+<p class="text-gray-500 text-xs font-bold py-2">T</p>
+<p class="text-gray-500 text-xs font-bold py-2">F</p>
+<p class="text-gray-500 text-xs font-bold py-2">S</p>
+<button class="h-10 w-10 text-gray-400 col-start-4 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">1</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">2</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">3</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">4</button>
+<button class="h-10 w-10 text-white text-sm font-bold leading-normal bg-[var(--primary-color)] rounded-full">5</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">6</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">7</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">8</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">9</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">10</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">11</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">12</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">13</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">14</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">15</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">16</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">17</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">18</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">19</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">20</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">21</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">22</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">23</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">24</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">25</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">26</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">27</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">28</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">29</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">30</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">31</button>
+</div>
+</div>
+<div class="bg-white border border-gray-200 rounded-lg p-4">
+<div class="flex items-center justify-between mb-4">
+<div class="w-10"></div>
+<p class="text-gray-800 text-lg font-semibold">August 2024</p>
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-gray-100">
+<span class="material-symbols-outlined text-gray-600">chevron_right</span>
+</button>
+</div>
+<div class="grid grid-cols-7 text-center">
+<p class="text-gray-500 text-xs font-bold py-2">S</p>
+<p class="text-gray-500 text-xs font-bold py-2">M</p>
+<p class="text-gray-500 text-xs font-bold py-2">T</p>
+<p class="text-gray-500 text-xs font-bold py-2">W</p>
+<p class="text-gray-500 text-xs font-bold py-2">T</p>
+<p class="text-gray-500 text-xs font-bold py-2">F</p>
+<p class="text-gray-500 text-xs font-bold py-2">S</p>
+<button class="h-10 w-10 text-gray-400 col-start-5 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">1</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">2</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">3</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">4</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">5</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">6</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">7</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">8</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">9</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">10</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">11</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">12</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">13</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">14</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">15</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">16</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">17</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">18</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">19</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">20</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">21</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">22</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">23</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">24</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">25</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">26</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">27</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">28</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">29</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">30</button>
+<button class="h-10 w-10 text-gray-700 text-sm font-medium leading-normal hover:bg-gray-100 rounded-full">31</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h2 class="text-gray-800 text-2xl font-bold leading-tight">Scheduled Entries</h2>
+<div class="overflow-x-auto">
+<div class="border border-gray-200 rounded-lg bg-white">
+<table class="min-w-full divide-y divide-gray-200">
+<thead class="bg-gray-50">
+<tr>
+<th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider" scope="col">Date</th>
+<th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider" scope="col">Crew</th>
+<th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider" scope="col">Equipment</th>
+<th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider" scope="col">Lot</th>
+</tr>
+</thead>
+<tbody class="bg-white divide-y divide-gray-200">
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">July 15, 2024</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Crew Alpha</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Excavator 1, Bulldozer 2</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Lot 3A</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">July 20, 2024</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Crew Beta</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Crane 1, Loader 1</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Lot 2B</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">August 5, 2024</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Crew Gamma</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Compactor 1, Grader 1</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Lot 1C</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>
